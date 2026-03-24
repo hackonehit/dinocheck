@@ -1,0 +1,2502 @@
+[
+    {
+        "name": "Managarmr",
+        "shopPrice": 3000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Rex",
+        "shopPrice": 2000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Giga",
+        "shopPrice": 5000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "-",
+        "shopPrice": 3300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Achatina",
+        "shopPrice": 7600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Allosaurus",
+        "shopPrice": 4100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Ankylosaurus",
+        "shopPrice": 1700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Araneo",
+        "shopPrice": 7500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Archaeopteryx",
+        "shopPrice": 5600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Argentavis",
+        "shopPrice": 8000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Armadoggo",
+        "shopPrice": 2200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Arthropluera",
+        "shopPrice": 1000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Baryonyx",
+        "shopPrice": 7900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Beelzebufo",
+        "shopPrice": 3000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Brontosaurus",
+        "shopPrice": 3800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Carbonemys",
+        "shopPrice": 2000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Carcharodontosaurus",
+        "shopPrice": 2900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Carnotaurus",
+        "shopPrice": 1300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Castoroides",
+        "shopPrice": 1700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Ceratosaurus",
+        "shopPrice": 4100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Chalicotherium",
+        "shopPrice": 4100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Coelacanth",
+        "shopPrice": 4500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Compy",
+        "shopPrice": 1100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Arthropluera",
+        "shopPrice": 2500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Carnotaurus",
+        "shopPrice": 1000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Chalicotherium",
+        "shopPrice": 4900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Dilophosaur",
+        "shopPrice": 1100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Giganotosaurus",
+        "shopPrice": 4500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Paraceratherium",
+        "shopPrice": 3400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Pteranodon",
+        "shopPrice": 7400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Raptor",
+        "shopPrice": 7300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Reaper King",
+        "shopPrice": 4400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Rex",
+        "shopPrice": 3400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Rock Drake",
+        "shopPrice": 3200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Spino",
+        "shopPrice": 3700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Stegosaurus",
+        "shopPrice": 6000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Triceratops",
+        "shopPrice": 7100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Corrupted Wyvern",
+        "shopPrice": 1500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Daeodon",
+        "shopPrice": 2300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Defense Unit",
+        "shopPrice": 4000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Deinosuchus",
+        "shopPrice": 4100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dilophosaur",
+        "shopPrice": 4900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dimetrodon",
+        "shopPrice": 7100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dimorphodon",
+        "shopPrice": 7500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Diplocaulus",
+        "shopPrice": 5600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Diplodocus",
+        "shopPrice": 7300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dire Bear",
+        "shopPrice": 7600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Direwolf",
+        "shopPrice": 5700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dodo",
+        "shopPrice": 2600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Doedicurus",
+        "shopPrice": 5400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dreadmare",
+        "shopPrice": 6300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dreadnoughtus",
+        "shopPrice": 1000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Dung Beetle",
+        "shopPrice": 2000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Enforcer",
+        "shopPrice": 6100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Equus",
+        "shopPrice": 4100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Gacha",
+        "shopPrice": 5800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Gallimimus",
+        "shopPrice": 3900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Gasbags",
+        "shopPrice": 6900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Giant Queen Bee",
+        "shopPrice": 5300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Giganotosaurus",
+        "shopPrice": 4700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Gigantoraptor",
+        "shopPrice": 7800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Hesperornis",
+        "shopPrice": 2800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Hyaenodon",
+        "shopPrice": 7600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Ichthyornis",
+        "shopPrice": 2300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Iguanodon",
+        "shopPrice": 5400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Kairuku",
+        "shopPrice": 2200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Kaprosuchus",
+        "shopPrice": 3000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Kentrosaurus",
+        "shopPrice": 6500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "King Titan",
+        "shopPrice": 5100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Lymantria",
+        "shopPrice": 5500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Lystrosaurus",
+        "shopPrice": 5800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Mammoth",
+        "shopPrice": 5700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Mantis",
+        "shopPrice": 2700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Megalania",
+        "shopPrice": 3800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Megaloceros",
+        "shopPrice": 3300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Megalosaurus",
+        "shopPrice": 6100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Meganeura",
+        "shopPrice": 1800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Megatherium",
+        "shopPrice": 5900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Mesopithecus",
+        "shopPrice": 6100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Microraptor",
+        "shopPrice": 3100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Morellatops",
+        "shopPrice": 5800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Moschops",
+        "shopPrice": 6500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Onyc",
+        "shopPrice": 7700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Otter",
+        "shopPrice": 6200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Oviraptor",
+        "shopPrice": 7200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Ovis",
+        "shopPrice": 8000,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Pachy",
+        "shopPrice": 7300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Pachyrhinosaurus",
+        "shopPrice": 4700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Paraceratherium",
+        "shopPrice": 3900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Parasaur",
+        "shopPrice": 6500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Pegomastax",
+        "shopPrice": 1600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Phiomia",
+        "shopPrice": 5800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Piranha",
+        "shopPrice": 2400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Polar Bear",
+        "shopPrice": 6200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Procoptodon",
+        "shopPrice": 6900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Pteranodon",
+        "shopPrice": 7300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Pulmonoscorpius",
+        "shopPrice": 5100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Purlovia",
+        "shopPrice": 7100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Quetzal",
+        "shopPrice": 1800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Raptor",
+        "shopPrice": 3100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Rock Elemental",
+        "shopPrice": 2200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Rubble Golem",
+        "shopPrice": 5400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Sabertooth",
+        "shopPrice": 2600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Sabertooth Salmon",
+        "shopPrice": 6900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Sarco",
+        "shopPrice": 7200,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Scout",
+        "shopPrice": 6700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Snow Owl",
+        "shopPrice": 2400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Spino",
+        "shopPrice": 2700,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Stegosaurus",
+        "shopPrice": 2400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Tapejara",
+        "shopPrice": 7900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Terror Bird",
+        "shopPrice": 7100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Therizinosaur",
+        "shopPrice": 6500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Thorny Dragon",
+        "shopPrice": 2400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Thylacoleo",
+        "shopPrice": 7800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Titanoboa",
+        "shopPrice": 3100,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Titanomyrma Drone",
+        "shopPrice": 7600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Titanomyrma Soldier",
+        "shopPrice": 2800,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Triceratops",
+        "shopPrice": 2500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Trilobite",
+        "shopPrice": 1400,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Troodon",
+        "shopPrice": 3300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Velonasaur",
+        "shopPrice": 6300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Water Jug Bug",
+        "shopPrice": 4600,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Woolly Rhino",
+        "shopPrice": 6900,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Yeti",
+        "shopPrice": 7500,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    },
+    {
+        "name": "Yutyrannus",
+        "shopPrice": 5300,
+        "minLevel": 300,
+        "minLevelPercentage": 0.6,
+        "levelRules": [
+            {
+                "max": 100,
+                "percent": 0.1
+            },
+            {
+                "max": 200,
+                "percent": 0.3
+            },
+            {
+                "max": 300,
+                "percent": 0.5
+            }
+        ]
+    }
+]
